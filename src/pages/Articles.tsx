@@ -47,7 +47,7 @@ export default function Articles() {
           title={"Battery Pack Conjugate Heat Transfer"}
           date={"December 2026"}
           description={
-            "A COMSOL study of how well forced air cools a small battery pack, and how the heat transfer coefficient changes with inlet velocity."
+            "A project for my CFD class at Georgia Tech: a COMSOL study of how well forced air cools a small battery pack, and how the heat transfer coefficient changes with inlet velocity."
           }
           link={"/battery-pack-conjugate-heat-transfer.pdf"}
           newTab
