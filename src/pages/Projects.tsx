@@ -3,6 +3,7 @@ import Header from "../components/Header";
 import ProjectCard from "../components/ProjectCard";
 
 import carSimGif from "../articles/Navier2D/car-sim.gif";
+import batteryPackImage from "../assets/battery-pack-cht.webp";
 
 import "../styles/Projects.css";
 
@@ -20,6 +21,15 @@ export default function Projects() {
       </div>
 
       <div className="projects-container">
+
+        <ProjectCard
+          image={batteryPackImage}
+          title="Battery Pack Conjugate Heat Transfer"
+          description="A Conjugate Heat Transfer Overview."
+          buttonText="Watch Video"
+          buttonIcon={<i className="bi bi-youtube"></i>}
+          link="https://youtu.be/0Dh0fP34tI4"
+        />
 
         <ProjectCard
           image={"https://kyletennison.b-cdn.net/nv-thing-small.webp"}
